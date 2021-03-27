@@ -30,7 +30,7 @@ Lesson content can be accessed in a student's preferred order. The first page pr
 <p align="center">
 <img src="https://i.imgur.com/8mcblGP.png" alt="Simulated terminal environment from a Tux For Starters command lesson." width="800" />
 </p>
-After reading a module and completing its accompanying quiz, a student is then assigned a task using the knowledge they acquired. This is done through a simulated terminal environment, which mimics a real Linux shell. This terminal is not a full implementation of Linux, so it only carries enough command simulation for the specific assignment. Regardless, implementing an actual Linux shell can pose security risks in the back-end.
+After reading a module and completing its accompanying quiz, a student is then assigned a task using the knowledge they acquired. This is done through a simulated terminal environment, which mimics a traditional Linux shell for better realism. This terminal is not a full implementation of Linux as it only carries enough command simulation for the specific assignment. Regardless, implementing an actual Linux shell can pose security risks in the back-end.
 <br><br>
 A student uses the new command they learnt to solve the scenario listed above the shell window and are assigned a star ranking based on the number of attempts.
 
