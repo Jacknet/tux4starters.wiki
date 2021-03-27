@@ -18,7 +18,7 @@ Above each page are links to other parts of the application. These can be access
 <p align="center">
 <img src="https://i.imgur.com/MiCjtOJ.png" alt="Star ranking assigned for a multiple choice question." width="240" />
 </p>
-In Tux For Starters, a student's performance is tracked using stars in ranks of one, two, or three based on how well they scored and the number of attempts. A three-star ranking is considered a full score for the lesson. No matter on how many attempts a student makes in one lesson sitting, they will always receive at least one star to indicate the student has completed the module. This star system is used to entice the student to re-attempt the lesson to get a better ranking.
+In Tux For Starters, a student's performance is tracked using stars in ranks of one, two, or three based on how well they scored and the number of attempts. A three-star ranking is considered a full score for the lesson. No matter how many attempts a student makes in one lesson sitting, they will always receive at least one star to indicate the student has completed the module. This star system is used to entice the student to re-attempt the lesson to get a better ranking.
 
 ### Module content and quiz
 <p align="center">
